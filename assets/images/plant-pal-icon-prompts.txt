@@ -1,0 +1,8 @@
+Plant Pal icon generation
+Tool: built-in image_gen tool
+
+Foreground prompt:
+Use case: logo-brand. Create a square mobile launcher icon foreground: a simple friendly pothos plant with three bold heart-shaped forest-green leaves, a short stem, and a terracotta pot. Flat graphic illustration with clean edges and no tiny details. Center the entire plant within the middle 55% of the canvas, leaving generous padding for Android adaptive icon masks. Transparent background. No text, lettering, border, shadow, or watermark.
+
+Opaque icon edit prompt (reference: plant-pal-icon-foreground.png):
+Use case: background-extraction. Edit the supplied launcher icon by replacing only its transparent background with a completely opaque solid warm cream #F7F5EE background. Preserve the plant, colors, size, placement, padding, and square canvas exactly. No text, border, shadow, or watermark. This is the opaque app-icon version.

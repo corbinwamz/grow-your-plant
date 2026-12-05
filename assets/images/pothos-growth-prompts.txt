@@ -1,0 +1,7 @@
+Generated with the built-in image_gen tool, using pothos.png as the edit target.
+
+pothos-seedling.png
+Use case: precise-object-edit. Game asset for Plant Pal. Edit this mature golden pothos into its SEEDLING growth stage: only two small variegated heart-shaped pothos leaves on a short stem emerging from visible soil. Keep the terracotta pot and saucer exactly the same size and position, same square canvas, warm ivory paper background, gouache texture, soft grounding shadow and camera angle. Remove all large foliage and trailing vines. Seedling must be visibly tiny with ample empty space above the pot. No text, no border, no other objects.
+
+pothos-young.png
+Use case: precise-object-edit. Game asset for Plant Pal. Edit this mature golden pothos into its YOUNG growth stage: a small upright golden pothos with six variegated heart-shaped leaves, reaching halfway from the pot rim to the original mature plant's top. No long trailing vines. Keep terracotta pot and saucer exactly the same size and position, square canvas, warm ivory paper background, gouache texture, grounding shadow and camera angle. There must be ample empty space above and beside the young foliage, clearly larger than a two-leaf seedling but much smaller than this mature bush. No text, no border, no other objects.
